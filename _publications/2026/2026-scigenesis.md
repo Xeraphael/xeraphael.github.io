@@ -5,6 +5,7 @@ selected:       true
 display_order:  1
 pub:            "arXiv preprint"
 pub_date:       "2026"
+cover:          /assets/images/covers/SciGenesis.png
 authors:
 - Rui Li
 - Zixuan Hu

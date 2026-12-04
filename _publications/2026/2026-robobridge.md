@@ -5,6 +5,7 @@ selected:       true
 display_order:  3
 pub:            "arXiv preprint"
 pub_date:       "2026"
+cover:          /assets/images/covers/RoboBridge.png
 authors:
 - Chenxi Li
 - Zhangrui Zhao

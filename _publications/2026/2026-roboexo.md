@@ -6,6 +6,7 @@ selected:       true
 display_order:  2
 pub:            "NeurIPS"
 pub_date:       "2026"
+cover:          /assets/images/covers/RoboExo.png
 authors:
 - Rui Li
 - Zixuan Hu
