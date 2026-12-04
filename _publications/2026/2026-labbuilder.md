@@ -2,6 +2,7 @@
 title:          "LabBuilder: Protocol-Grounded 3D Layout Generation for Interactable and Safe Laboratory"
 date:           2026-05-04 00:00:00 +0800
 selected:       true
+display_order:  6
 pub:            "ICML"
 pub_date:       "2026"
 cover:          /assets/images/covers/LabBuilder.png

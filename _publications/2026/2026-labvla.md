@@ -2,6 +2,7 @@
 title:          "LabVLA: Grounding Vision-Language-Action Models in Scientific Laboratories"
 date:           2026-06-11 00:00:00 +0800
 selected:       true
+display_order:  5
 pub:            "arXiv preprint"
 pub_date:       "2026"
 cover:          /assets/images/covers/LabVLA.png
