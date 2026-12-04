@@ -7,7 +7,7 @@ positions:
 - name: Zhejiang University
 
 
-email: "lichenxi@pjlab.org.cn"
+email: "chenxilx18@163.com"
 # cv_link: link-to-your-cv-file
 github: Xeraphael
 wechat_qrcode: /assets/images/photos/wechat.png
@@ -19,10 +19,10 @@ wechat_qrcode: /assets/images/photos/wechat.png
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    Hi! I am a Ph.D. student in the College of Computer Science and Technology at Zhejiang University, supervised by <a href="https://scholar.google.com/citations?hl=zh-CN&user=Ox6SxpoAAAAJ" target="_blank">Dongzhan Zhou</a>. I am also a joint research intern at the Shanghai Artificial Intelligence Laboratory.
+    Hi! I am a Ph.D. student in the College of Computer Science and Technology at Zhejiang University, supervised by <a href="https://scholar.google.com/citations?hl=zh-CN&amp;user=Ox6SxpoAAAAJ" target="_blank">Dongzhan Zhou</a> and <a href="https://scholar.google.com/citations?user=pw_0Z_UAAAAJ&amp;hl=en" target="_blank">Wanli Ouyang</a>. I am also a joint research intern at the Shanghai Artificial Intelligence Laboratory.
   </p>
   <p>
-    My research interests lie in embodied intelligence, computer vision, and multi-agent systems.
+    My research focuses on <strong>Embodied AI</strong>, particularly Robot Use Agent (RUA), WAM, and VLA.
   </p>
 
 portrait_url: /assets/images/photos/my_picture.jpg
